@@ -3,3 +3,4 @@
 
 cloudflaired tunneling
 phone server
+easy setup
